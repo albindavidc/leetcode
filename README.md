@@ -625,6 +625,7 @@
 | [0590-n-ary-tree-postorder-traversal](https://github.com/albindavidc/LeetCode/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0606-construct-string-from-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/albindavidc/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0623-add-one-row-to-tree](https://github.com/albindavidc/LeetCode/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/albindavidc/LeetCode/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0654-maximum-binary-tree/) | Medium |
@@ -692,6 +693,7 @@
 | [0572-subtree-of-another-tree](https://github.com/albindavidc/LeetCode/tree/main/0572-subtree-of-another-tree/) | Easy |
 | [0606-construct-string-from-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/albindavidc/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0623-add-one-row-to-tree](https://github.com/albindavidc/LeetCode/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/albindavidc/LeetCode/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0654-maximum-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0654-maximum-binary-tree/) | Medium |
@@ -846,6 +848,7 @@
 | [0542-01-matrix](https://github.com/albindavidc/LeetCode/tree/main/0542-01-matrix/) | Medium |
 | [0559-maximum-depth-of-n-ary-tree](https://github.com/albindavidc/LeetCode/tree/main/0559-maximum-depth-of-n-ary-tree/) | Easy |
 | [0617-merge-two-binary-trees](https://github.com/albindavidc/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0623-add-one-row-to-tree](https://github.com/albindavidc/LeetCode/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0655-print-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0655-print-binary-tree/) | Medium |
 | [0684-redundant-connection](https://github.com/albindavidc/LeetCode/tree/main/0684-redundant-connection/) | Medium |
@@ -900,6 +903,7 @@
 | [0590-n-ary-tree-postorder-traversal](https://github.com/albindavidc/LeetCode/tree/main/0590-n-ary-tree-postorder-traversal/) | Easy |
 | [0606-construct-string-from-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0606-construct-string-from-binary-tree/) | Medium |
 | [0617-merge-two-binary-trees](https://github.com/albindavidc/LeetCode/tree/main/0617-merge-two-binary-trees/) | Easy |
+| [0623-add-one-row-to-tree](https://github.com/albindavidc/LeetCode/tree/main/0623-add-one-row-to-tree/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0652-find-duplicate-subtrees](https://github.com/albindavidc/LeetCode/tree/main/0652-find-duplicate-subtrees/) | Medium |
 | [0655-print-binary-tree](https://github.com/albindavidc/LeetCode/tree/main/0655-print-binary-tree/) | Medium |
