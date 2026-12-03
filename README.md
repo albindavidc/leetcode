@@ -20,6 +20,7 @@
 | [0118-pascals-triangle](https://github.com/albindavidc/LeetCode/tree/main/0118-pascals-triangle/) | Easy |
 | [0120-triangle](https://github.com/albindavidc/LeetCode/tree/main/0120-triangle/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/albindavidc/LeetCode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0137-single-number-ii](https://github.com/albindavidc/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0139-word-break](https://github.com/albindavidc/LeetCode/tree/main/0139-word-break/) | Medium |
 | [0152-maximum-product-subarray](https://github.com/albindavidc/LeetCode/tree/main/0152-maximum-product-subarray/) | Medium |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/albindavidc/LeetCode/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -712,6 +713,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/albindavidc/LeetCode/tree/main/0067-add-binary/) | Easy |
+| [0137-single-number-ii](https://github.com/albindavidc/LeetCode/tree/main/0137-single-number-ii/) | Medium |
 | [0187-repeated-dna-sequences](https://github.com/albindavidc/LeetCode/tree/main/0187-repeated-dna-sequences/) | Medium |
 | [0190-reverse-bits](https://github.com/albindavidc/LeetCode/tree/main/0190-reverse-bits/) | Easy |
 | [0222-count-complete-tree-nodes](https://github.com/albindavidc/LeetCode/tree/main/0222-count-complete-tree-nodes/) | Easy |
