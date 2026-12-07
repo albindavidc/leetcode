@@ -14,7 +14,7 @@ var search = function (nums, target) {
         if (nums[mid] === target) {
             return true;
         }
-        
+
         if (nums[left] === nums[mid] && nums[mid] === nums[right]) {
             left++
             right--
