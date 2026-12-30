@@ -50,6 +50,7 @@
 | [0368-largest-divisible-subset](https://github.com/albindavidc/LeetCode/tree/main/0368-largest-divisible-subset/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/albindavidc/LeetCode/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/albindavidc/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0384-shuffle-an-array](https://github.com/albindavidc/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0406-queue-reconstruction-by-height](https://github.com/albindavidc/LeetCode/tree/main/0406-queue-reconstruction-by-height/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/albindavidc/LeetCode/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
 | [0419-battleships-in-a-board](https://github.com/albindavidc/LeetCode/tree/main/0419-battleships-in-a-board/) | Medium |
@@ -345,6 +346,7 @@
 | [0375-guess-number-higher-or-lower-ii](https://github.com/albindavidc/LeetCode/tree/main/0375-guess-number-higher-or-lower-ii/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/albindavidc/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0382-linked-list-random-node](https://github.com/albindavidc/LeetCode/tree/main/0382-linked-list-random-node/) | Medium |
+| [0384-shuffle-an-array](https://github.com/albindavidc/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0398-random-pick-index](https://github.com/albindavidc/LeetCode/tree/main/0398-random-pick-index/) | Medium |
 | [0441-arranging-coins](https://github.com/albindavidc/LeetCode/tree/main/0441-arranging-coins/) | Easy |
 | [0445-add-two-numbers-ii](https://github.com/albindavidc/LeetCode/tree/main/0445-add-two-numbers-ii/) | Medium |
@@ -977,6 +979,7 @@
 | [0307-range-sum-query-mutable](https://github.com/albindavidc/leetcode/tree/main/0307-range-sum-query-mutable/) | Medium |
 | [0341-flatten-nested-list-iterator](https://github.com/albindavidc/LeetCode/tree/main/0341-flatten-nested-list-iterator/) | Medium |
 | [0380-insert-delete-getrandom-o1](https://github.com/albindavidc/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
+| [0384-shuffle-an-array](https://github.com/albindavidc/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0449-serialize-and-deserialize-bst](https://github.com/albindavidc/LeetCode/tree/main/0449-serialize-and-deserialize-bst/) | Medium |
 | [0535-encode-and-decode-tinyurl](https://github.com/albindavidc/LeetCode/tree/main/0535-encode-and-decode-tinyurl/) | Medium |
 | [0622-design-circular-queue](https://github.com/albindavidc/LeetCode/tree/main/0622-design-circular-queue/) | Medium |
@@ -989,6 +992,7 @@
 | ------- | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/albindavidc/LeetCode/tree/main/0380-insert-delete-getrandom-o1/) | Medium |
 | [0382-linked-list-random-node](https://github.com/albindavidc/LeetCode/tree/main/0382-linked-list-random-node/) | Medium |
+| [0384-shuffle-an-array](https://github.com/albindavidc/leetcode/tree/main/0384-shuffle-an-array/) | Medium |
 | [0398-random-pick-index](https://github.com/albindavidc/LeetCode/tree/main/0398-random-pick-index/) | Medium |
 | [0528-random-pick-with-weight](https://github.com/albindavidc/LeetCode/tree/main/0528-random-pick-with-weight/) | Medium |
 ## Doubly-Linked List
