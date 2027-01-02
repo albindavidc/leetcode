@@ -10,7 +10,7 @@ var minMoves2 = function (nums) {
     let ele = nums[median]
 
     for (let i = 0; i<nums.length; i++) {
-        count += Math.abs(nums[i] - ele)
+        count += Math.abs(ele - nums[i])
     }
 
     return count
